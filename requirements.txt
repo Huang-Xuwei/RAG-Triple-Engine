@@ -1,0 +1,9 @@
+# RAG Tutorial 
+# 核心依赖（示例 01-05, 07 只需要这些）
+pydantic>=2.0
+numpy>=1.24
+requests>=2.28
+
+# 微服务依赖（示例 06 需要）
+fastapi>=0.100
+uvicorn>=0.23
